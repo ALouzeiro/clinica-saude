@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Vida Saudável</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Clínica Vida Saudável</h1>
+    <nav>
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção de Serviços -->
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="assets/atendimento.jpg" alt="Atendimento Médico">
+        <h3>Atendimento Médico</h3>
+        <p>Consultas presenciais e online com especialistas.</p>
+      </div>
+      <div class="card">
+        <img src="assets/exames.jpg" alt="Exames Laboratoriais">
+        <h3>Exames e Imagens</h3>
+        <p>Exames laboratoriais e de imagem com resultado rápido.</p>
+      </div>
+      <div class="card">
+        <img src="assets/nutricionista.jpg" alt="Aconselhamento Nutricional">
+        <h3>Aconselhamento Nutricional</h3>
+        <p>Planos alimentares personalizados com nutricionistas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Equipe -->
+  <section id="equipe">
+    <h2>Nossa Equipe</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="assets/equipe1.jpg" alt="Dr. João Silva">
+        <h3>Dr. João Silva</h3>
+        <p>Médico Clínico Geral</p>
+      </div>
+      <div class="card">
+        <img src="assets/equipe1.jpg" alt="Dra. Maria Souza">
+        <h3>Dra. Maria Souza</h3>
+        <p>Nutricionista</p>
+      </div>
+      <div class="card">
+        <img src="assets/equipe1.jpg" alt="Dra. Ana Costa">
+        <h3>Dra. Ana Costa</h3>
+        <p>Médica Radiologista</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário de Contato -->
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="cidade">Cidade:</label>
+      <input type="text" id="cidade" name="cidade">
+
+      <label for="estado">Estado:</label>
+      <input type="text" id="estado" name="estado">
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Clínica Vida Saudável - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
